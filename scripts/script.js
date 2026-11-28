@@ -152,7 +152,7 @@
       id: 'rpg-asako',
       number: '05',
       community: 'RPG Asako',
-      event: 'Event title to be announced',
+      event: 'Kirby’s Sweet Christmas',
       date: 'DEC 14 — DEC 25, 2026',
       startDate: '2026-12-14',
       endDate: '2026-12-25',
