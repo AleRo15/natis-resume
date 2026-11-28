@@ -102,9 +102,35 @@
       ]
     },
 
+     {
+      id: 'coraline',
+      number: '03',
+      community: 'Roleplay ES Ducks',
+      event: 'Detrás de la puerta',
+      date: 'NOV 25 — NOV 30, 2026',
+      startDate: '2026-11-25',
+      endDate: '2026-11-30',
+      status: 'IN PROGRESS',
+      statusClass: 'progress',
+      role: 'EDITOR',
+      profile: 'assets/images/perfil05.png',
+      profileUrl: 'https://app.duckapps.com.br/c/roleplay-es-ducks/u/6wjkez',
+      communityUrl: 'https://app.duckapps.com.br/c/roleplay-es-ducks',
+
+      contributions: [
+        {
+          title: 'Gift profile themes',
+          type: 'PROFILE THEME DESIGN',
+          folder: 'coraline',
+          preview: 'assets/events/project-xiii/staff-chat-edits/preview.png',
+          note: 'Profile themes created as event gifts.'
+        }
+      ]
+    },
+
     {
       id: 'vdk-under-the-snow',
-      number: '03',
+      number: '04',
       community: 'VDK',
       event: 'VDK: Under the snow',
       date: 'DEC 09 — DEC 13, 2026',
@@ -124,7 +150,7 @@
 
     {
       id: 'rpg-asako',
-      number: '04',
+      number: '05',
       community: 'RPG Asako',
       event: 'Event title to be announced',
       date: 'DEC 14 — DEC 25, 2026',
