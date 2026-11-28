@@ -122,7 +122,7 @@
           title: 'Gift profile themes',
           type: 'PROFILE THEME DESIGN',
           folder: 'coraline',
-          preview: 'assets/events/project-xiii/staff-chat-edits/preview.png',
+          preview: 'assets/events/coraline/profile-themes/preview.png',
           note: 'Profile themes created as event gifts.'
         }
       ]
