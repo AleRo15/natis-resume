@@ -106,7 +106,7 @@
       id: 'coraline',
       number: '03',
       community: 'Roleplay ES Ducks',
-      event: 'Detrás de la puerta',
+      event: 'El Otro Mundo',
       date: 'NOV 25 — NOV 30, 2026',
       startDate: '2026-11-25',
       endDate: '2026-11-30',
