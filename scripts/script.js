@@ -163,9 +163,24 @@
       profileUrl: 'https://app.duckapps.com.br/c/rpg-asako/u/tbv46g',
       communityUrl: 'https://app.duckapps.com.br/c/rpg-asako',
 
-      contributions: [],
+      contributions: [
 
-      pending: 'The event name and contributions have not been announced yet.'
+         {
+          title: 'Guia de Atividades Cover',
+          type: 'COVER',
+          folder: 'event covers',
+          preview: 'assets/events/kirby-sweet-christmas/covers/preview.gif',
+          note: 'Cover made for the event blog.'
+        },
+        {
+          title: 'Event web countdown',
+          type: 'WEB / EVENT COUNTDOWN',
+          folder: 'kirby’s sweet christmas',
+          preview: 'assets/events/kirby-sweet-christmas/countdown/preview.gif',
+          note: 'Countdown website created for the event. Visit the website here: <a href="https://kirbys-sweet-christmas.netlify.app/" target="_blank" rel="noopener noreferrer">Kirby’s Sweet Christmas Countdown</a>'
+        }
+         
+      ]
     }
   ];
 
