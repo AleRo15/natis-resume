@@ -169,7 +169,7 @@
           title: 'Guia de Atividades Cover',
           type: 'COVER',
           folder: 'event covers',
-          preview: 'assets/events/kirby-sweet-christmas/covers/preview.gif',
+          preview: 'assets/events/kirby-sweet-christmas/covers/preview1.gif',
           note: 'Cover made for the event blog.'
         },
         {
